@@ -1,22 +1,22 @@
 {
   "product": "bysn-nest",
   "channel": "beta",
-  "version": "0.1.4-beta.1",
+  "version": "0.1.4-beta.2",
   "date": "2026-11-30",
-  "notes": "Merge pull request #48 from boysenmathias/release/beta-0.1.4\n\nBèta 0.1.4 en herstel Ubuntu-pakket\n",
+  "notes": "BYSN Nest 0.1.4-beta.2\n\nDemo-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nNieuw:\n- Een nesting wordt bewerkt in één venster tegelijk; anderen kijken mee en kunnen met bevestiging overnemen. De kiosk werkt altijd door.\n- Restplaten: een gesneden plaat heel bewaren en later verder snijden, met hetzelfde nulpunt en 10 mm rond wat al uitgesneden is.\n- Platen gesneden melden en terugdraaien kan ook in Nest.\n- Alles nesten: alle materialen in één keer, met voorkeurplaten per materiaal. Een tekort aan platen wordt achteraf gemeld.\n- Snijtabel per machine, met import en een wizard om materialen te koppelen. Een materiaal zonder koppeling krijgt geen CAM en geen kostprijs.\n- Prijsberekening met operator, stroom, gas en schroot, en PDF-rapporten.\n- Startpakket voor materialen, voorraad importeren en exporteren, en instelbare projectnummers.\n- Sneller markeerlettertype.\n\nVerbeterd en hersteld:\n- Voorraad wordt nooit meer dubbel geboekt bij tegelijk goedkeuren of een dubbele klik.\n- Een nieuwe nesting verwijdert geen andere conceptnesting meer van hetzelfde project en materiaal.\n- Geplaatste stukken worden juist geteld over alle nestings.\n- Niet-goedgekeurde nestings kunnen verwijderd worden; de plaatvoorraad is compacter.\n- Een venster dat openstond tijdens een update, laadt opnieuw in plaats van een fout te tonen.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.1.4-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.4-beta.1/bysn-nest-server_0.1.4-beta.1_amd64.deb",
-      "sha256": "f8ba34f2d25cb8812ed9a9e5766d09ca1f881e761ec29a140037e330b0c555aa",
-      "size": 96913808
+      "file": "bysn-nest-server_0.1.4-beta.2_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.4-beta.2/bysn-nest-server_0.1.4-beta.2_amd64.deb",
+      "sha256": "cb1512b632c4f211345956005e3a7e8ab190d0b205d0d81957cf1a30deb2f87b",
+      "size": 97339468
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.1.4-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.4-beta.1/BYSN-Nest-Server-0.1.4-beta.1-x64.exe",
-      "sha256": "cdf1787a605c4e30d4a493c6147189561dbf57270a72dcb2c2bfea1e8ed526e0",
-      "size": 122690895
+      "file": "BYSN-Nest-Server-0.1.4-beta.2-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.4-beta.2/BYSN-Nest-Server-0.1.4-beta.2-x64.exe",
+      "sha256": "afdbf09823107fece2fdabf655c08bd483f1d77c389d4a1317ccabd3f65ead99",
+      "size": 123142904
     }
   }
 }
