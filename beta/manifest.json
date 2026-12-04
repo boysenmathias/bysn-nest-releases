@@ -1,22 +1,22 @@
 {
   "product": "bysn-nest",
   "channel": "beta",
-  "version": "0.1.5-beta.1",
+  "version": "0.1.5-beta.2",
   "date": "2026-12-04",
-  "notes": "BYSN Nest 0.1.5-beta.1\n\nDemo-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nNieuw:\n- Goedkeuren per plaat: keur één plaat goed terwijl de rest van de nesting bewerkbaar blijft. Stukken die nog niet geplaatst zijn, blijven in de nesting; met Open stukken vrijgeven gaan ze terug naar Te nesten. Zijn alle platen goedgekeurd, dan is de nesting af.\n- Snijgereedschap: snijden vanaf de rand, een vrije plaatlijn en een losse skeletlijn. Een onregelmatig reststuk gaat met zijn vorm naar de voorraad. Het gereedschap Rechthoek / L is weg.\n- Plaatmaat wijzigen met een rechtsklik op een plaat.\n- Prijs, schroot en BYSN-plaat per plaatformaat. Bij het bijwerken krijgt elk formaat de prijs die de materiaalset had; controleer de prijzen in de voorraad.\n- Import: materiaal, dikte, soort en aantal per DXF; losse stukken bij projecten. CADMAN-SDI is ingebouwd en staat uit tot je ze aanzet.\n- CAM: een stuk aanklikken en openen in de CAM-editor, markeringen als aparte laag, automatische microjoints en bruggen apart instelbaar voor buiten- en binnencontouren, Inlopen verleggen, en de kop beneden houden na het snijden (standaard uit).\n- Flycut rakend langs de gaten en vierkante gaten in doorlopende banen. Op de Deratech-besturing blijft flycut nog uit.\n- Nieuw markeerlettertype Nest rail: één insteek per stuknaam.\n- Materiaalsets: alle instellingen in één tabel.\n- Nieuw logo.\n\nVerbeterd en hersteld:\n- CAM-meldingen houden het programma niet meer tegen; controleer het snijpad. Uitlopen worden nu ook gecontroleerd en elke plaat wordt volledig nagekeken.\n- Deratech-NC volgt het formaat dat de besturing laadt, en de nestmaat telt vanaf de plaathoek met plaat- en skeletsneden.\n- Een machine zonder flycut snijdt magenta gaten gewoon.\n- Na plaat- of skeletsneden gaat de kop weer volledig omhoog.\n- Skeletsneden blijven uit de stukken.\n- Desktopvenster zonder menubalk; functies staan in het lint.\n\n",
+  "notes": "BYSN Nest 0.1.5-beta.2\n\nDemo-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nNieuw:\n- Machines: maximale verplaatsing in X en Y; een te grote plaat wordt geweigerd bij het nesten.\n- Machines: nulpunt in een van de vier hoeken en de X-as langs de lange of de korte kant. De Deratech-NC rekent om; de standaard (linksonder, lange kant) blijft zoals het was.\n- Deratech: plaat doorsnijden over de rand zonder insteek, volgens de handleiding van de besturing (buiten de plaat beginnen met de kop vast).\n- Snijkop: schakelaar om de kop ook over gesneden stukken beneden te houden (standaard uit).\n- Import: DXF, XML en STEP in één lijst. Per stuk kies je één materiaalset; per dikte stel je een voorkeur-materiaalset in, en in de lijst volstaat dan een dikte.\n- Project: kolom Materiaal met de materiaalsets, en een 3D-voorbeeld van stukken uit een STEP-bestand. Klik erop om het model te openen en de uitslag bij te werken.\n- Precalculatie: het reststuk wordt afgesneden en teruggerekend in plaats van een volle plaat aan te rekenen.\n\nVerbeterd:\n- Gesneden melden heeft een eigen icoon; Alles goedkeuren verschijnt pas vanaf twee platen.\n- De simulatie gebruikt de volle hoogte van het venster.\n- Overzicht zonder gekleurde rand.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.1.5-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.5-beta.1/bysn-nest-server_0.1.5-beta.1_amd64.deb",
-      "sha256": "f28a263cfb79e532822a35943788c80d1e08cf1f72df5facd5d639fbbb61c509",
-      "size": 97617416
+      "file": "bysn-nest-server_0.1.5-beta.2_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.5-beta.2/bysn-nest-server_0.1.5-beta.2_amd64.deb",
+      "sha256": "075e638d75600dbd92225a9b1aa81babe7fc22c04c7483ec07c734e18ae6259d",
+      "size": 97748628
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.1.5-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.5-beta.1/BYSN-Nest-Server-0.1.5-beta.1-x64.exe",
-      "sha256": "04396a43d2a3332ce8046f97a7ad3d530a1350f618217eea210f1c8cc46c998e",
-      "size": 123428837
+      "file": "BYSN-Nest-Server-0.1.5-beta.2-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.5-beta.2/BYSN-Nest-Server-0.1.5-beta.2-x64.exe",
+      "sha256": "2fa42d2f233e8d25044af24bd4c943e325c9b329c24febbdac319e02e543e639",
+      "size": 123521553
     }
   }
 }
