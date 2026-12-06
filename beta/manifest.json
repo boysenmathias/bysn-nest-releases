@@ -1,22 +1,28 @@
 {
   "product": "bysn-nest",
   "channel": "beta",
-  "version": "0.1.6-beta.1",
+  "version": "0.1.7-beta.1",
   "date": "2026-12-06",
-  "notes": "BYSN Nest 0.1.6-beta.1\n\nDemo-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nBelangrijk na het bijwerken:\n- Laad het pluginbestand van de machine opnieuw (Instellingen › Machines › Postprocessor › Pluginbestand inladen, bv. postprocessor.nestpp.json van de Deratech). Oude pluginbestanden zonder proefset zijn niet meer geldig; zonder nieuw bestand maakt de machine geen NC.\n\nNieuw:\n- Postprocessors zijn scripts in het pluginbestand, met een proefset: Nest controleert bij het inladen en bij elke start dat het bestand dezelfde NC geeft. Geeft het na een update andere NC, dan verschijnt een waarschuwing op de machinepagina en bij elke nieuwe CAM.\n- Machines › Postprocessor: versie en uitkomst van de proefset, Versies… (een oudere versie terugzetten) en Proberen… (een nieuw pluginbestand uitproberen op een nesting zonder het in te laden).\n- NC-bestandsnaam per machine met tags, bv. {project}_{kwaliteit}-{dikte:2}_{nesting:4}_{plaat}. Leeg = de naam zoals vroeger.\n- Hoogteregeling staat nu per machine (Instellingen › Machines).\n- Programmavenster ook voor Ubuntu: pakket bysn-nest-desktop op de downloadpagina, met menu-item. Op de server-pc opent het meteen de lokale server; downloads gaan naar de map Downloads met een melding.\n- Deratech: flycut met straal uit en kop vast tijdens het positioneren (staat standaard uit; zet het aan om te testen). Plaat doorsnijden zonder F-variabelen.\n\nVerbeterd:\n- Het programmavenster (Windows en Ubuntu) start zonder kort een verbindings- of laadscherm te tonen.\n- Stuknamen op gesneden stukken staan niet meer in spiegelschrift.\n\n",
+  "notes": "BYSN Nest 0.1.7-beta.1\n\nDemo-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nKomt u van 0.1.5 of ouder: laad na het bijwerken het pluginbestand van de machine opnieuw (Instellingen › Machines › Postprocessor › Pluginbestand inladen, bv. postprocessor.nestpp.json van de Deratech). Vanaf 0.1.6 hoeft dat niet.\n\nNieuw:\n- Bijwerken op Windows: na «Nu installeren» verschijnt een klein venster dat toont hoe ver de update staat (back-up en downloaden, installeren, klaar) en daarna BYSN Nest zelf weer opent. Dit werkt vanaf de volgende update; de update naar deze versie verloopt nog zoals vroeger.\n- Ubuntu: de update vanuit Nest werkt ook het programmavenster bij als het op de server-pc staat (vanaf de volgende update).\n\nVerbeterd:\n- Knijpen op het touchpad zoomt vlot in en uit op platen, in de CAD-editor en in de simulator, en draait geen geselecteerd stuk meer. In het programmavenster wordt de hele app niet meer vergroot door te knijpen.\n- Nest voelt meer aan als een programma: tekst wordt niet meer per ongeluk geselecteerd bij slepen of dubbelklikken (wel nog in invoervelden, NC en meldingen), en de muis toont een gewone pijl.\n- In het programmavenster doen browsertoetsen niets meer: F5 en Ctrl+R laden de app niet opnieuw, Ctrl+P en Ctrl+F openen geen afdruk- of zoekvenster van de browser.\n- Een afbeelding of link slepen toont geen doorschijnend sleepbeeld meer.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
+    "deb-desktop-x86_64": {
+      "file": "bysn-nest-desktop_0.1.7-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.7-beta.1/bysn-nest-desktop_0.1.7-beta.1_amd64.deb",
+      "sha256": "f4d9d95c87d70c5cc7cd3ee09107a1c0936f190451609676dc4cd5345f967fcf",
+      "size": 1330048
+    },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.1.6-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.6-beta.1/bysn-nest-server_0.1.6-beta.1_amd64.deb",
-      "sha256": "a9aa7968d737a0accc7d76f8ce92b3306e988c41ab3a025a99741b2e31dc4d78",
-      "size": 98148096
+      "file": "bysn-nest-server_0.1.7-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.7-beta.1/bysn-nest-server_0.1.7-beta.1_amd64.deb",
+      "sha256": "e77a19aac3946544f62d6a2b67a686b1e7ffb73859ea0fe9d9be77b8ced1f7ce",
+      "size": 98128972
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.1.6-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.6-beta.1/BYSN-Nest-Server-0.1.6-beta.1-x64.exe",
-      "sha256": "74d3bd442d06e7350adc0c18c2c8e4cca190e03f9ac8819d4e608637c1182bd1",
-      "size": 124254329
+      "file": "BYSN-Nest-Server-0.1.7-beta.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.7-beta.1/BYSN-Nest-Server-0.1.7-beta.1-x64.exe",
+      "sha256": "d583b7333ce2a011a283307c74935a01c083bac7b4cf6e35d3ee74e474a53204",
+      "size": 124285036
     }
   }
 }
