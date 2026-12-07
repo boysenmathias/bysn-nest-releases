@@ -1,28 +1,28 @@
 {
   "product": "bysn-nest",
   "channel": "beta",
-  "version": "0.1.10-beta.1",
+  "version": "0.1.11-beta.1",
   "date": "2026-12-07",
-  "notes": "BYSN Nest 0.1.10-beta.1\n\nBeta-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine. De markeertekst is in deze versie veranderd: markeer eerst een proefstuk.\n\nKomt u van 0.1.5 of ouder: laad na het bijwerken het pluginbestand van de machine opnieuw (Instellingen › Machines › Postprocessor › Pluginbestand inladen, bv. postprocessor.nestpp.json van de Deratech). Vanaf 0.1.6 hoeft dat niet.\n\nNieuw:\n- Trayicoon van de Nest-server (Windows): toont of de server draait, het adres voor werkposten, Nest openen, Systeem en updates en het logboek. Herstarten, stoppen en starten vragen bevestiging van Windows (beheerder).\n- Naam markeren per onderdeel: alle stuks, 1 per plaat of geen. Te kiezen in het project, in de stukkenlijst van de nesting en in de popup van een stuk; rechtsklik op een stuk op de plaat → Markering verwijderen.\n\nVerbeterd:\n- Markeertekst Nest rail: elke letter is één lijn, zonder lijn onder de tekst en zonder lusjes; tussen de letters blijft de kop beneden. Lettervormen opnieuw getekend (onder meer U, V, S, Z, 3, 5 en de 0 zonder schuine streep).\n- Het onderdeel en de nesting tonen de stuknaam in het gekozen markeerlettertype.\n- Rechtsklik in de nesting annuleert eerst de lijn waar u mee bezig bent en dan het actieve gereedschap.\n- Een stuk dat u zelf afsnijdt, telt als reststuk vanaf 50 mm; het reststuk wordt niet meer dubbel getoond.\n- Automatisch nesten neemt zoveel standaardplaten als nodig, zonder vast aantal, en toont tijdens het nesten alleen de platen die gebruikt worden. «Reststuk afsnijden» volgt de algemene instelling.\n- Documentontwerp staat bij Bedrijf en logo, met een voorbeeldpagina per ontwerp.\n- Materiaalherkenning staat onder Instellingen › Import › XML-bronnen.\n- De tekening van het geselecteerde onderdeel in het project is weer zichtbaar.\n\n",
+  "notes": "BYSN Nest 0.1.11-beta.1\n\nBeta-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nKomt u van 0.1.5 of ouder: laad na het bijwerken het machinepakket opnieuw in (Instellingen › Machines › Machinepakket inladen, bv. deratech-keba.nestmachine.json). Zonder postprocessor maakt CAM geen NC.\n\nNieuw:\n- De NC-kop bevat de geschatte tijd per plaat en het gewicht per onderdeel (Deratech-plugin 1.1: %Estimated_nest_time in minuten, %Part_weight in kg). De tijd komt uit hetzelfde bewegingsmodel als de calculatie en de simulatie.\n\nVerbeterd:\n- Ontbreekt de postprocessor van de machine, dan meldt CAM dat in plaats van stil een JSON-bestand te geven; de downloadknop heet dan «Download IR (JSON)».\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.1.10-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.10-beta.1/bysn-nest-desktop_0.1.10-beta.1_amd64.deb",
-      "sha256": "fabcd9b818394b6f12fb17daf8daa24f1a4efdbf673e6af3feb6059f9ec671ce",
-      "size": 1400836
+      "file": "bysn-nest-desktop_0.1.11-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.11-beta.1/bysn-nest-desktop_0.1.11-beta.1_amd64.deb",
+      "sha256": "7d0510c909763418f5fade3acc951d497c9ea5048ff11ef222c410c8dd5be2d7",
+      "size": 1400560
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.1.10-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.10-beta.1/bysn-nest-server_0.1.10-beta.1_amd64.deb",
-      "sha256": "2bb37c1d48aa5b80dfec973bd7d55600c3ac3bd70c234cc4491e7e9a07187cc6",
-      "size": 98727412
+      "file": "bysn-nest-server_0.1.11-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.11-beta.1/bysn-nest-server_0.1.11-beta.1_amd64.deb",
+      "sha256": "e3d83f11bf7170855d998bb3d3bc1f983499796890cc64fac0366a4d45b084ed",
+      "size": 98670632
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.1.10-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.10-beta.1/BYSN-Nest-Server-0.1.10-beta.1-x64.exe",
-      "sha256": "6073773b279ec78e573d0fedccbc154de826a153deebd32438f4aaa19b7b3253",
-      "size": 121290825
+      "file": "BYSN-Nest-Server-0.1.11-beta.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.11-beta.1/BYSN-Nest-Server-0.1.11-beta.1-x64.exe",
+      "sha256": "3d8bd4f6671927fe3949cb04a131a54cadfd50c86950bd7678cccd52932ae940",
+      "size": 121312909
     }
   }
 }
