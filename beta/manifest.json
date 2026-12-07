@@ -1,28 +1,28 @@
 {
   "product": "bysn-nest",
   "channel": "beta",
-  "version": "0.1.8-beta.1",
-  "date": "2026-12-06",
-  "notes": "BYSN Nest 0.1.8-beta.1\n\nDemo-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nKomt u van 0.1.5 of ouder: laad na het bijwerken het pluginbestand van de machine opnieuw (Instellingen › Machines › Postprocessor › Pluginbestand inladen, bv. postprocessor.nestpp.json van de Deratech). Vanaf 0.1.6 hoeft dat niet.\n\nNieuw:\n- Instellingen › Systeem › Over BYSN Nest: versie, de licentieovereenkomst en de lijst van gebruikte open-source onderdelen met hun licenties.\n- De Windows-installer toont de licentieovereenkomst van BYSN Nest. De overeenkomst en de licenties van derden staan ook in de installatiemap (LICENTIEOVEREENKOMST.txt, LICENTIES-DERDEN.txt).\n\nVerbeterd:\n- Instellingen: het overzicht past op één scherm, zonder scrollen.\n- De naam van de pagina staat niet meer rechts in de bovenbalk (wel nog onderaan in de statusbalk).\n- Na een geslaagde update worden oude updatepakketten opgeruimd.\n- Het rekenprogramma van de nestmotor heet in de installatie nest-solver.\n\n",
+  "version": "0.1.9-beta.1",
+  "date": "2026-12-07",
+  "notes": "BYSN Nest 0.1.9-beta.1\n\nDemo-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nKomt u van 0.1.5 of ouder: laad na het bijwerken het pluginbestand van de machine opnieuw (Instellingen › Machines › Postprocessor › Pluginbestand inladen, bv. postprocessor.nestpp.json van de Deratech). Vanaf 0.1.6 hoeft dat niet.\n\nNieuw:\n- NC-exportmap per machine (Instellingen › Machines): elke nieuwe NC wordt meteen in die map op de server gezet; een nieuwere versie overschrijft de oude.\n- Elke download en export (documenten, NC, voorraad, lijsten) opent een Opslaan als-venster, ook in de desktopapp op Linux.\n- Klanten: kies onderaan 20, 50 of alle klanten per pagina, met het totaal erbij.\n\nVerbeterd:\n- Automatisch nesten toont de voortgang: fase (platen zoeken, verdichten, gaten vullen, afronden), rekentijd en tussenresultaten ook tijdens het verdichten.\n- Bijwerken toont een voortgangsbalk bij het downloaden (MB, snelheid, resterende tijd) en de tijd per stap.\n- Materialen: het tabblad Materiaalsets staat eerst.\n- Dunnere, rustigere scrollbalken.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.1.8-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.8-beta.1/bysn-nest-desktop_0.1.8-beta.1_amd64.deb",
-      "sha256": "2ce65a466b43aca0dced11046121d00884ea0318b3322c151797a59e9e7504b1",
-      "size": 1398184
+      "file": "bysn-nest-desktop_0.1.9-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.9-beta.1/bysn-nest-desktop_0.1.9-beta.1_amd64.deb",
+      "sha256": "ab4b4d7398b82f92f3852ccd0170ef2a40d5b36e3216384ed15d7df149118ebf",
+      "size": 1399696
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.1.8-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.8-beta.1/bysn-nest-server_0.1.8-beta.1_amd64.deb",
-      "sha256": "0442b626dbd00c84314d8f5ddd041453fd785a2fc398716562f41cd1f187b6b0",
-      "size": 98467532
+      "file": "bysn-nest-server_0.1.9-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.9-beta.1/bysn-nest-server_0.1.9-beta.1_amd64.deb",
+      "sha256": "f0b167b630540c7a332a91df1c2dc424f2af487ed54f6b84d9bb76eba0118578",
+      "size": 98628352
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.1.8-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.8-beta.1/BYSN-Nest-Server-0.1.8-beta.1-x64.exe",
-      "sha256": "afb6b771a6ecca60641cbc175f130f4dd8a701be0a6273b68d9b67ee818cf2a9",
-      "size": 121022551
+      "file": "BYSN-Nest-Server-0.1.9-beta.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.9-beta.1/BYSN-Nest-Server-0.1.9-beta.1-x64.exe",
+      "sha256": "63aa647a726cf0f08fde09799e3f879ed1470640eb04f066a82ada3e1366794e",
+      "size": 121189020
     }
   }
 }
