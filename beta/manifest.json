@@ -1,28 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "beta",
-  "version": "0.1.12-beta.1",
-  "date": "2026-12-07",
-  "notes": "BYSN Nest 0.1.12-beta.1\n\nBeta-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nLaad na het bijwerken het machinepakket opnieuw in (Instellingen › Machines › Machinepakket inladen, bv. deratech-keba.nestmachine.json): de Deratech-plugin gaat naar 1.3.\n\nNieuw:\n- Plaatmarkering: plaatnummer, dikte en maat in een hoek van elke productieplaat (Instellingen › CAM › Gaten en markeren › Markeren; standaard uit, hoek instelbaar). Het nummer is dat van de restplaat als de plaat na het snijden bewaard wordt.\n- Bruggen en microjoints wegklikken: klik er met hetzelfde gereedschap nog eens op, ook op automatisch geplaatste. Werkt in de CAM van de nesting en in de CAM-editor.\n- Dikte van een onderdeel wijzigen in het project en bij losse stukken, zolang het stuk niet op een nesting staat.\n- Stukken toevoegen aan een nesting: open stukken van hetzelfde materiaal uit andere projecten of losse stukken.\n- Markeren als flycut, één start per stuk; aanrakende markeerlijnen worden één lijn.\n- De Stukkenlijst kan breder en hoger gesleept worden.\n\nVerbeterd:\n- Automatische bruggen komen bij voorkeur op rechte stukken. Op een cirkel wordt netjes een stuk uit de boog genomen; een boog eindigt altijd op dezelfde straal als hij begint (geen «Error in the circle definition» meer op de besturing).\n- Geschatte tijd in de NC-kop in seconden.\n- «X langs de lange kant» draait een staande plaat niet meer: de plaat gaat naar de machine zoals Nest ze toont.\n- Eén plaat goedkeuren terwijl er nog stukken open zijn: de lijst toont «1 plaat goedgekeurd · N nog te nesten» in plaats van «Goedgekeurd 1/1».\n- Na het importeren blijft de importwachtrij leeg.\n- De schakelaars voor bruggen en microjoints volgen de hoofdschakelaar.\n- De hoogte en plaats van de stuknaam volgen altijd de huidige instelling.\n\n",
+  "version": "0.2.0-beta.1",
+  "date": "2026-12-12",
+  "notes": "BYSN Nest 0.2.0-beta.1\n\nBeta-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nLaad na het bijwerken het machinepakket opnieuw in (Instellingen › Machines › Machinepakket inladen, bv. deratech-keba.nestmachine.json): de Deratech-plugin gaat naar 1.6. De piercingtechnologie is nu per snijrij in te stellen; kijk de snijtabel na.\n\nNieuw:\n- Automatisch nesten: gedeelde platenkeuze met losse reststukken, een favoriete plaat en een keuze van strategie.\n- Standaardstukken: eigen bibliotheek en «Gaten vullen» om lege plekken op een plaat met standaardstukken op te vullen.\n- Open nestings als tabbladen, met een lijst van alle open nestings. Alle nestings van een project in één keer openen, ook meteen na Alles nesten (optie).\n- Nestings sorteren op aangemaakt of bewerkt; plaat toevoegen onder de platenlijst.\n- Stukkenlijst breder en verplaatsbaar, met Stukken toevoegen; aantallen gewoon invullen.\n- Losse stukken werken zoals projectonderdelen en staan in de voortgangsfilters.\n- CAM: folie wegbranden, snijtechnologieën Fast en Special, diep markeren (laag DIEP_MARK), kophoogte vastzetten op scherpe hoeken, leapfroghoogte naar de machine.\n- CAM: piercingtechnologie per snijrij.\n- CAD: uitlijnen horizontaal/verticaal en een Selecteren-knop; onderdeel openen via rechtsklik in de editor.\n- Snelle knoppen voor ongedaan maken en opnieuw.\n- Programmavenster op een werkpost bijwerken vanaf de Nest-server.\n- Kostprijs: terugvalprijs voor platen zonder prijs; voortgangsbalk bij Alles nesten.\n- BYSN Core: kosten worden vastgelegd bij het goedkeuren, zodat een nacalculatie niet meer verandert als prijzen of snijtabellen later wijzigen. Na een storing gaat de wachtrij in de juiste volgorde verder.\n- Schrootaftrek werkt ook met BYSN Core actief.\n\nVerbeterd:\n- Rapporten (PDF) werken nu ook in de Windows-app.\n- CAM rekent veel sneller bij grote nestings; de stukken blijven zichtbaar tijdens het berekenen.\n- Latten en lange smalle stukken: betere inloop en microjoints.\n- Markeringen en stuknamen staan op ware grootte, blijven leesbaar en binnen de vorm van een reststuk.\n- Kleine overlap van binnencontouren wordt aanvaard.\n- Een verwijderd reststuk trekt de goedkeuring in.\n- Het gekozen lettertype van de stuknaam is zichtbaar in de editor.\n- Opslaan als nieuw onderdeel telt de stukken opnieuw.\n- Het tekenlint past weer op een scherm van 1366 px; de primaire knop blijft leesbaar in donker thema.\n- De importlijst staat in een tijdelijke map.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.1.12-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.12-beta.1/bysn-nest-desktop_0.1.12-beta.1_amd64.deb",
-      "sha256": "3439f101ad2ccaf0d9ef02ba413a773e053686215f26a04d6e10ebb2d37d66db",
-      "size": 1400756
+      "file": "bysn-nest-desktop_0.2.0-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/bysn-nest-desktop_0.2.0-beta.1_amd64.deb",
+      "sha256": "5f74b6b2808b4154344e18017947c0da6689dcd5c5de3153fba3403d4139d9f7",
+      "size": 2060936
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.1.12-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.12-beta.1/bysn-nest-server_0.1.12-beta.1_amd64.deb",
-      "sha256": "e5265be1b7d25e0c4054a45c6d4529947356035b3578594a493c6e8d57959706",
-      "size": 98748708
+      "file": "bysn-nest-server_0.2.0-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/bysn-nest-server_0.2.0-beta.1_amd64.deb",
+      "sha256": "dd2033d3cb15e95233e36cf9fdbd40fef196d153e5ee201f0bf2ce7f117a60fa",
+      "size": 99063924
+    },
+    "win-desktop-x86_64": {
+      "file": "BYSN-Nest-Werkpost-0.2.0-beta.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/BYSN-Nest-Werkpost-0.2.0-beta.1-x64.exe",
+      "sha256": "3defd0b25c67d0be2ea48d5d19c453b66d683da8af0f4bb161f49faa6e7a63f7",
+      "size": 3616738
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.1.12-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.1.12-beta.1/BYSN-Nest-Server-0.1.12-beta.1-x64.exe",
-      "sha256": "d92cf71a07a09ea3cf92bcca37a7ab6e1a18cb3c097fdbcdb769e47882b94f3b",
-      "size": 121313192
+      "file": "BYSN-Nest-Server-0.2.0-beta.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/BYSN-Nest-Server-0.2.0-beta.1-x64.exe",
+      "sha256": "e35899c6005a895d6c2322b6b7867e114f87e614d2a59eee9117a2b7a374d7fc",
+      "size": 122198127
     }
   }
 }
