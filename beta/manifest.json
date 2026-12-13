@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "beta",
-  "version": "0.2.0-beta.1",
-  "date": "2026-12-12",
-  "notes": "BYSN Nest 0.2.0-beta.1\n\nBeta-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nLaad na het bijwerken het machinepakket opnieuw in (Instellingen › Machines › Machinepakket inladen, bv. deratech-keba.nestmachine.json): de Deratech-plugin gaat naar 1.6. De piercingtechnologie is nu per snijrij in te stellen; kijk de snijtabel na.\n\nNieuw:\n- Automatisch nesten: gedeelde platenkeuze met losse reststukken, een favoriete plaat en een keuze van strategie.\n- Standaardstukken: eigen bibliotheek en «Gaten vullen» om lege plekken op een plaat met standaardstukken op te vullen.\n- Open nestings als tabbladen, met een lijst van alle open nestings. Alle nestings van een project in één keer openen, ook meteen na Alles nesten (optie).\n- Nestings sorteren op aangemaakt of bewerkt; plaat toevoegen onder de platenlijst.\n- Stukkenlijst breder en verplaatsbaar, met Stukken toevoegen; aantallen gewoon invullen.\n- Losse stukken werken zoals projectonderdelen en staan in de voortgangsfilters.\n- CAM: folie wegbranden, snijtechnologieën Fast en Special, diep markeren (laag DIEP_MARK), kophoogte vastzetten op scherpe hoeken, leapfroghoogte naar de machine.\n- CAM: piercingtechnologie per snijrij.\n- CAD: uitlijnen horizontaal/verticaal en een Selecteren-knop; onderdeel openen via rechtsklik in de editor.\n- Snelle knoppen voor ongedaan maken en opnieuw.\n- Programmavenster op een werkpost bijwerken vanaf de Nest-server.\n- Kostprijs: terugvalprijs voor platen zonder prijs; voortgangsbalk bij Alles nesten.\n- BYSN Core: kosten worden vastgelegd bij het goedkeuren, zodat een nacalculatie niet meer verandert als prijzen of snijtabellen later wijzigen. Na een storing gaat de wachtrij in de juiste volgorde verder.\n- Schrootaftrek werkt ook met BYSN Core actief.\n\nVerbeterd:\n- Rapporten (PDF) werken nu ook in de Windows-app.\n- CAM rekent veel sneller bij grote nestings; de stukken blijven zichtbaar tijdens het berekenen.\n- Latten en lange smalle stukken: betere inloop en microjoints.\n- Markeringen en stuknamen staan op ware grootte, blijven leesbaar en binnen de vorm van een reststuk.\n- Kleine overlap van binnencontouren wordt aanvaard.\n- Een verwijderd reststuk trekt de goedkeuring in.\n- Het gekozen lettertype van de stuknaam is zichtbaar in de editor.\n- Opslaan als nieuw onderdeel telt de stukken opnieuw.\n- Het tekenlint past weer op een scherm van 1366 px; de primaire knop blijft leesbaar in donker thema.\n- De importlijst staat in een tijdelijke map.\n\n",
+  "version": "0.2.1-beta.1",
+  "date": "2026-12-13",
+  "notes": "BYSN Nest 0.2.1-beta.1\n\nBeta-versie. Maak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nNieuw:\n- NestSaw (zagen): scherm Zagen met zaagmachines, profielbibliotheek (ook IPE, HEA, HEB, UPN en eigen profielen) en staafvoorraad. Zaagplannen met verstekken en resten, bewaren en voorraad boeken, zaaglijst-PDF en etiketten (80 × 60 mm). Prijzen per profiel uit Core.\n- NestSaw: profielen uit de 3D-import rechtstreeks naar Zagen, met herkenning van koker, buis, hoek, U, I, T en strip. Ronde buizen met verstek en diamantbuizen (45° gedraaid in de V-klem) worden herkend.\n- Zaag-kiosk: staven afvinken per patroon en in de kiosk wisselen tussen Laser en Zaag.\n- Hoeken buiten het zwenkbereik van de zaag worden haaks op de langste lengte meegenomen, met een afschrijfblad.\n- Modules: Nest2D, Nest3D en NestSaw aan- en uitzetten bij Instellingen › Modules en licentie. Een licentiesleutel per module kan al ingevuld worden; deze bètaversie heeft nog geen licentie nodig.\n- Installatie: een bestaande installatie bijwerken, wijzigen of verwijderen vanuit het installatieprogramma.\n\nOpgelost:\n- 3D-import: grote assemblies laden in seconden in plaats van minuten; kokers met afgeronde hoeken en meer standaardkokers.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.2.0-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/bysn-nest-desktop_0.2.0-beta.1_amd64.deb",
-      "sha256": "5f74b6b2808b4154344e18017947c0da6689dcd5c5de3153fba3403d4139d9f7",
-      "size": 2060936
+      "file": "bysn-nest-desktop_0.2.1-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.1-beta.1/bysn-nest-desktop_0.2.1-beta.1_amd64.deb",
+      "sha256": "6b843eadc8bf70297c91dc86470e0a117a0657545eaa0e37e8e007b066cfcb90",
+      "size": 2061084
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.2.0-beta.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/bysn-nest-server_0.2.0-beta.1_amd64.deb",
-      "sha256": "dd2033d3cb15e95233e36cf9fdbd40fef196d153e5ee201f0bf2ce7f117a60fa",
-      "size": 99063924
+      "file": "bysn-nest-server_0.2.1-beta.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.1-beta.1/bysn-nest-server_0.2.1-beta.1_amd64.deb",
+      "sha256": "cf3182aa09c27128d44e1f54ebb3bcb6b246ab01d200e82600837a4e089a6d79",
+      "size": 102122644
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.2.0-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/BYSN-Nest-Werkpost-0.2.0-beta.1-x64.exe",
-      "sha256": "3defd0b25c67d0be2ea48d5d19c453b66d683da8af0f4bb161f49faa6e7a63f7",
-      "size": 3616738
+      "file": "BYSN-Nest-Werkpost-0.2.1-beta.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.1-beta.1/BYSN-Nest-Werkpost-0.2.1-beta.1-x64.exe",
+      "sha256": "753d0d208c298c90853cf87c64452b2e808a085ad0ac6bb042bd27170d11e5d0",
+      "size": 3615580
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.2.0-beta.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.0-beta.1/BYSN-Nest-Server-0.2.0-beta.1-x64.exe",
-      "sha256": "e35899c6005a895d6c2322b6b7867e114f87e614d2a59eee9117a2b7a374d7fc",
-      "size": 122198127
+      "file": "BYSN-Nest-Server-0.2.1-beta.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.1-beta.1/BYSN-Nest-Server-0.2.1-beta.1-x64.exe",
+      "sha256": "c44013326aab30f2741b6a9b00a96e70138c1791c7707e50c4567f64c7f0d9ea",
+      "size": 123229350
     }
   }
 }
