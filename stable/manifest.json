@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.2.2",
-  "date": "2026-12-13",
-  "notes": "BYSN Nest 0.2.2\n\nVanaf deze versie heeft BYSN Nest een licentie nodig. Vul na het bijwerken je licentiesleutel per module in bij Instellingen › Modules en licentie en kies Activeren. Zonder geactiveerde licentie staat Nest in alleen-lezen: je kunt alles bekijken, NC downloaden en een back-up maken, maar niets wijzigen. Heb je nog geen sleutel, neem dan contact op met BYSN.\n\nMaak vóór het bijwerken een back-up; test NC eerst op de machine. Laad na het bijwerken het machinepakket opnieuw in (Instellingen › Machines › Machinepakket inladen). De piercingtechnologie is nu per snijrij in te stellen; kijk de snijtabel na.\n\nNieuw:\n- Licenties en modules: Nest2D, Nest3D, NestSaw, elk met een eigen sleutel, te beheren bij Instellingen › Modules en licentie.\n- NestSaw (zagen): profielbibliotheek (ook IPE, HEA, HEB, UPN en eigen profielen), staafvoorraad, zaagplannen met verstekken en resten, zaaglijst-PDF, etiketten en zaag-kiosk. Profielen rechtstreeks uit de 3D-import.\n- Automatisch nesten: gedeelde platenkeuze met reststukken, favoriete plaat en een keuze van strategie; voortgangsbalk bij Alles nesten.\n- Standaardstukken met «Gaten vullen» om lege plekken op een plaat op te vullen.\n- Open nestings als tabbladen; stukkenlijst breder en verplaatsbaar.\n- Installatie: een bestaande installatie bijwerken, wijzigen of verwijderen vanuit het installatieprogramma.\n\nOpgelost:\n- 3D-import: grote assemblies laden in seconden in plaats van minuten.\n\n",
+  "version": "0.2.3",
+  "date": "2026-12-14",
+  "notes": "BYSN Nest 0.2.3\n\nMaak vóór het bijwerken een back-up; test NC eerst op de machine.\n\nNieuw:\n- Zagen (NestSaw): tabbladen Invoer, Zaagplan en Overzicht per profiel; rekentijd kiezen in het lint; na het berekenen een melding en de staven die nog besteld moeten worden. De staaftekening en de zaaglijst-PDF tonen per stuk de lengte en de hoeken, met de echte profielhoogte. Diamantbuizen krijgen een middenstreep. Benutting telt nu op alle staven.\n- Zagen: lange stukken in twee delen zagen en samenlassen als dat een hele staaf uitspaart (lint › Lassen, standaard uit; per stuk «Niet lassen»).\n- Profielen per kwaliteit (staal, RVS, alu) met eigen gewicht en prijs; een standaardset staal, RVS en alu; profiel kiezen met een zoekveld.\n- Voorraad: tabbladen Platen en Profielen. De profielvoorraad heeft nu ook CSV-import en -export, prijzen uit BYSN, filters per kwaliteit, soort en vorm. Bij het zagen gaat wat in voorraad ligt voor op inkoop.\n- Nest2D kan uit voor een installatie met alleen zagen.\n- Import: STEP wordt meteen ingelezen met de boom van de samenstelling; plaatwerk en profielen apart; 3D-import als losse stukken, naar een nieuw project of naar een project uit BYSN Core. Een open 3D-import blijft staan na herladen.\n- Te nesten: alles aan- of uitvinken en «Nest geselecteerde» in het lint.\n- Project en klant kiezen met een zoekveld.\n- Microjoints bij smalle stukken nu standaard tot 85 mm breed (een eigen instelling blijft behouden).\n\nOpgelost:\n- Een los stuk op een plaat zakt na het nesten netjes naar de beginhoek.\n- De CAM-editor vanuit een nesting toont alleen het aangeklikte stuk, niet de hele plaat.\n- Lijsten (profielen, Te nesten, zagen) scrollen tot onderaan.\n- Een kleine afschuining (tot 5 mm) aan een profieleinde maakt het stuk niet meer onzaagbaar.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.2.2_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.2/bysn-nest-desktop_0.2.2_amd64.deb",
-      "sha256": "2b08a9d611e2aa487905a14a8254330fac20690bdb79cac70556e9d592f38c2b",
-      "size": 2062060
+      "file": "bysn-nest-desktop_0.2.3_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.3/bysn-nest-desktop_0.2.3_amd64.deb",
+      "sha256": "50a05ebe6d70b639ba6f4de7a5c5e8102e3c8180812b8909b4b41dc463db6064",
+      "size": 2067188
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.2.2_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.2/bysn-nest-server_0.2.2_amd64.deb",
-      "sha256": "672f723a884ad8cee96906f1459d03355dcbf1988b5ac33e41f32f9601bfed5f",
-      "size": 102418144
+      "file": "bysn-nest-server_0.2.3_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.3/bysn-nest-server_0.2.3_amd64.deb",
+      "sha256": "7aa6f0939e7df1a619b9998ae4bebd7dabfe74c21ca5612dbc18e525a9a0a2d5",
+      "size": 102794808
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.2.2-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.2/BYSN-Nest-Werkpost-0.2.2-x64.exe",
-      "sha256": "432c75c90cc07467574ce23e482138940170017acb73f9b3706cc92dc4b2c116",
-      "size": 3615238
+      "file": "BYSN-Nest-Werkpost-0.2.3-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.3/BYSN-Nest-Werkpost-0.2.3-x64.exe",
+      "sha256": "b5fdeee4fd26939394afc40cfa60788a9d56ad6edcf801f6c8e302e3f4532b91",
+      "size": 3616687
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.2.2-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.2/BYSN-Nest-Server-0.2.2-x64.exe",
-      "sha256": "9ad5f57191fc2c02d797dd2ddfd3a31eb18a68689ec04c024a2b8156a2a13a41",
-      "size": 123196105
+      "file": "BYSN-Nest-Server-0.2.3-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.3/BYSN-Nest-Server-0.2.3-x64.exe",
+      "sha256": "2a76605982d5c2a1def76198f63a674cc10d7d4b0bc0d794ea2f415927865b3e",
+      "size": 123437830
     }
   }
 }
