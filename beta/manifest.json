@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.2.6",
-  "date": "2026-12-16",
-  "notes": "BYSN Nest 0.2.6\n\nMaak vóór het bijwerken een back-up.\n\nNieuw:\n- Kiosk: op een gesneden plaat duid je met «Opnieuw snijden» stukken aan die opnieuw moeten (bv. verkeerd geplooid). Tik ze aan in de plaat of tel ze per onderdeel. Ze komen terug in Te nesten; de kost van de eerste plaat blijft, zodat het extra stuk mee in de nacalculatie komt.\n- Programmavenster op een werkpost: werkt zich bij het opstarten zelf bij als de server een nieuwere versie heeft.\n\nGewijzigd:\n- 3D-import: nieuwe versie van de 3D-kern. Veel meer plaatdelen ontvouwen nu (stukken met complexe vormen, randen en uitsparingen). De eerste verwerking van een groot bestand duurt iets langer door een volledige controle van de onderdelen; daarna gaat elk stuk snel, ook bij «opnieuw ontvouwen». Nieuwe stap in de voortgang: «Onderdelen controleren».\n- 3D-import: een stuk dat niet te ontvouwen is en geen projectnummer in de naam heeft, komt bij Overig (koopstuk) in plaats van bij Plaatwerk.\n- Postprocessors: geen previewmeldingen meer; de NC-knop heet gewoon «Download NC».\n\nOpgelost:\n- Een nesting met stukken van meerdere projecten (bv. via «Alles nesten») telt nu bij elk van die projecten mee: projectstatus (Te doen, Gedeeltelijk, Afgewerkt), de nestinglijst van het project en de controle bij project verwijderen.\n\n",
+  "version": "0.2.7",
+  "date": "2026-12-17",
+  "notes": "BYSN Nest 0.2.7\n\nMaak vóór het bijwerken een back-up.\n\nNieuw:\n- Import: één scherm voor DXF, CADMAN-XML en STEP. Sleep meerdere bestanden tegelijk in, ook terwijl een STEP nog ingelezen wordt. Links de bestanden met hun onderdelen en het 3D-model, rechts alle stukken in één lijst.\n- Import: het project bovenaan geldt voor de hele lijst; per bestand of per stuk kies je een ander project of losse stukken. Een nieuw project (ook in BYSN Core) maak je vanuit de lijst. De naam van elk stuk is aan te passen.\n- Materialen: tabblad Profielsets. Profielen gebruiken dezelfde kwaliteiten als platen, met per profiel en kwaliteit een prijs per kg of per meter en een eigen kg/m.\n- Profielvoorraad: prijs en BYSN Core-artikel per groep, prijs per meter, CSV-uitwisseling met maten (onbekende profielen worden aangemaakt).\n- BYSN Core: profielartikelen met verkoop per kg of per meter (met een BYSN Core die dit ondersteunt).\n- Materiaalpakket en startpakket: nu ook plaatformaten, plaatvoorraad, profielen, profielsets en profielvoorraad. Inlezen voegt alleen toe.\n\nGewijzigd:\n- Reststukken komen pas in de voorraad als de plaat gesneden of de staaf gezaagd gemeld is, niet meer bij goedkeuren of vrijgeven. Terugdraaien haalt ze er weer uit. Per nesting zet je dat aan of uit met «Reststukken naar voorraad»; de standaard staat in Instellingen → Nesten → Plaatvoorraad.\n- Een STEP-bestand vanuit een project gaat naar Import, met dat project al gekozen.\n\nOpgelost:\n- 3D-import: een sleuf of gat op de snijlaag van het model werd als markering gelezen en verdween; nu blijft het een snede.\n- 3D-import: een STEP met één stuk krijgt de bestandsnaam in plaats van de interne naam uit het model.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.2.6_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.6/bysn-nest-desktop_0.2.6_amd64.deb",
-      "sha256": "e2a73b98e9f4d1dfb00f4173c04a5f7d0c3a5daa9770dd4f71c2e144b47e16a6",
-      "size": 2061488
+      "file": "bysn-nest-desktop_0.2.7_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.7/bysn-nest-desktop_0.2.7_amd64.deb",
+      "sha256": "db8b85cb4e62bb759a45191a28d47a2c07143e81830de0081835d0419021e586",
+      "size": 2068124
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.2.6_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.6/bysn-nest-server_0.2.6_amd64.deb",
-      "sha256": "065d5a65bb2457aa72f59f15ba2f041223058c2bff0ed2d7518b6dfde686abe7",
-      "size": 137348032
+      "file": "bysn-nest-server_0.2.7_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.7/bysn-nest-server_0.2.7_amd64.deb",
+      "sha256": "5ae922101d87339978b3cf242a9bb977751a591abb374252b69516f860ead43a",
+      "size": 137346716
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.2.6-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.6/BYSN-Nest-Werkpost-0.2.6-x64.exe",
-      "sha256": "53be8a326cbc4b0072e7dac48be0abc04b6fadfe1b1e42f2d27497e61b18ede8",
-      "size": 3617760
+      "file": "BYSN-Nest-Werkpost-0.2.7-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.7/BYSN-Nest-Werkpost-0.2.7-x64.exe",
+      "sha256": "ccdf6afdf33aeb4b107e1cb3f2d4540541f48b95119e8fef3858afb14289ce95",
+      "size": 3617504
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.2.6-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.6/BYSN-Nest-Server-0.2.6-x64.exe",
-      "sha256": "89792f38ff9afc968eda443c1e91fb59e4efe9212e8128d7fc1f5baaf9458528",
-      "size": 159664806
+      "file": "BYSN-Nest-Server-0.2.7-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.2.7/BYSN-Nest-Server-0.2.7-x64.exe",
+      "sha256": "6f06472c0019de41ede3db9871d6b299629c452f401d083bd72bc1bffb1aea87",
+      "size": 159703106
     }
   }
 }
