@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.3.1",
-  "date": "2026-12-19",
-  "notes": "BYSN Nest 0.3.1\n\nMaak vóór het bijwerken een back-up.\n\nNieuw:\n- Calculatie: verkoopprijs bovenop de kostprijs. Regels voor opslag op materiaal en machine (of een verkoopuurtarief per machine), startkost en minimum per order; per project aan te passen, met vaste prijs en marge. Na het snijden zie je de werkelijke marge.\n- Calculatie: kostentabellen per calculatie, per materiaalgroep en per onderdeel. Het overzicht van BYSN Core staat nu per regel onderaan Calculatie (stukkenlijst, precalculatie, gesneden platen), met een knop per regel en «Alles bijwerken».\n- Plaatvoorraad: restplaat opmeten met een camerabeeld. De camera ijk je één keer per machine; daarna klik je de hoekpunten van de restplaat aan. Nest kan het beeld rechtstreeks van de camera ophalen (adres en wachtwoord per machine).\n- Zagen: zaaglijsten uit CAD importeren (CSV en Excel), met een vertaaltabel voor profielnamen in Instellingen → Zagen.\n- Profielen: afwerking bij profielsets, profielvoorraad en zaagplannen, zoals bij platen.\n- Automatisch nesten: «Verder nesten» nest alleen de open stukken op nieuwe platen; de bestaande platen blijven staan. Losse reststukken voeg je als eigen regel toe, en per standaardplaat kun je een vast aantal platen opgeven.\n- Import: kolom Materiaalset bij CADMAN-XML-stukken, automatisch gekozen (XML-mapping, herkende materiaalnaam of voorkeur per dikte) en aan te passen. Het aantal uit de XML is aan te passen.\n- Import: een stuk dat op geen enkele machine past, wordt niet geïmporteerd en staat in het rood in de importlijst.\n\nGewijzigd:\n- Materialen: de dichtheid staat in de tabel Kwaliteiten; de aparte tabel Soort en dichtheid is weg.\n- Goedgekeurde platen blijven op hun plaats en houden hun nummer in de nesting (groene rand met slotje).\n\nOpgelost:\n- Een gewijzigde inlooplengte, microjoints of bruggen in de materiaalset werkten niet door op een bestaande, niet-goedgekeurde nesting; de viewer maakt het programma nu opnieuw.\n- Kiosk: het kader «Plaat X van nest #Y gesneden» viel bij veel onderdelen onder het scherm, waardoor de knoppen niet te zien waren.\n\n",
+  "version": "0.4.0",
+  "date": "2026-12-20",
+  "notes": "BYSN Nest 0.4.0\n\nMaak vóór het bijwerken een back-up.\n\nNieuw:\n- Calculaties los van projecten: een prijsaanvraag nesten en berekenen zonder project, en ze later omzetten naar een nieuw of bestaand project.\n- Offerte voor klanten zonder ERP: een offerte-PDF met je bedrijfsgegevens, eigen regels, geldigheid en btw. Bij Verstuurd liggen de bedragen vast, met versies.\n- Offerte mailen: via Nest (e-mailserver instellen bij Documenten en bedrijf) of in je eigen mailprogramma (Outlook of het standaardprogramma), met de PDF als bijlage.\n- Zagen werkt zoals Nesten: zaagnests maak je uit Te nesten → Profielen en ze openen als tab. Autonest rekent op de achtergrond. Je stuurt bij door stukken te verplaatsen en staven vast te zetten.\n- Zagen: zaagtijd en zaagkosten per zaagnest, met snelheden per zaag en snijcapaciteit per materiaalsoort (Instellingen → Zagen), te overschrijven per profielset.\n- Zagen: simulatie als eigen tab, met bovenaanzicht (sneden en zaagbeugel) en zijaanzicht.\n- Zagen: de lijst met zaagnests werkt zoals Nestings: status, groeperen, sorteren en zoeken in het lint, voorbeeld rechts.\n- Te nesten: groeperen per project.\n- Import: kolom Afmeting, rood als een stuk op geen machine past; oranje als het op de machine past maar niet op de grootste plaat.\n- Machines: blok Werkbereik, diep markeren aan/uit per machine en per soort markering, snijtechnologieën met eigen nummer.\n\nGewijzigd:\n- Het lint scrolt met pijltjes als het venster te smal is, in plaats van alleen iconen te tonen. De werkruimtebalk blijft links, ook in een smal venster.\n- Schermen gelijkgetrokken: tabellen in kaarten, één marge, geen dubbele titels.\n- Materialen: tabbladen Plaatsets, Profielsets, Materialen.\n- Editor: Uitlijnen staat bij Tekenen. Tussen twee objecten schuift het kleinste als geheel naar de as, in welke volgorde je ook klikt; een contour blijft heel.\n\nOpgelost:\n- Editor: uitlijnen van een gat op het midden van een lijn trok de rechthoek uit vorm.\n- Instellingen: het kleurvak Accentkleur was lager dan de andere velden.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.3.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.3.1/bysn-nest-desktop_0.3.1_amd64.deb",
-      "sha256": "31eab3bd350a7078b9995365ffc1d75b1021bf3a69401f4b5af737344b6a147c",
-      "size": 2066744
+      "file": "bysn-nest-desktop_0.4.0_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.4.0/bysn-nest-desktop_0.4.0_amd64.deb",
+      "sha256": "071648c9900420a311d8beef3cca4f07dc3a226bb2185cdb7f92bb8f92989265",
+      "size": 2063372
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.3.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.3.1/bysn-nest-server_0.3.1_amd64.deb",
-      "sha256": "9cfeb636b444fb7e6697f8e47f23611827d7f0819554d153b53c2bc68dde82ce",
-      "size": 137904972
+      "file": "bysn-nest-server_0.4.0_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.4.0/bysn-nest-server_0.4.0_amd64.deb",
+      "sha256": "537e1bfa830fc4a005ee79dfcfa609327fcb353b1dd7d01ddab9d0afb1f9401f",
+      "size": 138355136
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.3.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.3.1/BYSN-Nest-Werkpost-0.3.1-x64.exe",
-      "sha256": "a4e3139989c996f8a5da4851b600eb798573cf5e41b56e5ca4c0f90263cfb96a",
-      "size": 3617549
+      "file": "BYSN-Nest-Werkpost-0.4.0-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.4.0/BYSN-Nest-Werkpost-0.4.0-x64.exe",
+      "sha256": "308ca9f1c27580f84d4d0fe863b5458a3142e971a2b73b939a956a3e42d49688",
+      "size": 3617349
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.3.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.3.1/BYSN-Nest-Server-0.3.1-x64.exe",
-      "sha256": "d4554a15427f0d2102827137703b849b3141ac0f994692e9a1fe704da291d4fb",
-      "size": 160219908
+      "file": "BYSN-Nest-Server-0.4.0-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.4.0/BYSN-Nest-Server-0.4.0-x64.exe",
+      "sha256": "d37399f64c5408c555d1ca972da5a21c911ab857a6b5f85bb639b4d0089620ec",
+      "size": 160503273
     }
   }
 }
