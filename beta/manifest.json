@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.5.0",
-  "date": "2026-12-20",
-  "notes": "BYSN Nest 0.5.0\n\nMaak vóór het bijwerken een back-up.\n\nNieuw:\n- Editor: onderdeel splitsen in twee delen (SPL, Opschonen → Stuk). Trek een lijn; je krijgt naam_A en naam_B, beide meteen open. De lijn loopt standaard door gaten; typ een rand in mm om een gat heel te houden.\n- Editor: bij een onderdeel uit een project komen de twee delen in hetzelfde project met dezelfde gegevens; het origineel verdwijnt (niet als het op een nesting staat).\n- Import: bij een stuk dat te groot is de knop «Splitsen in de editor». De delen komen terug in de importlijst.\n- Editor: spooklijnen bij plaatsen en verplaatsen (SPOOR, F11).\n- Editor: relaties zichtbaar als symbolen; aanklikken en Delete wist een relatie. Relatiemenu onder Uitlijnen: samenvallend, evenwijdig, loodrecht, gelijk, concentrisch, raaklijn, op één lijn, vastzetten.\n- Handleiding: hoofdstuk CAD-editor met voorbeelden en schermafbeeldingen.\n\n",
+  "version": "0.6.1",
+  "date": "2026-12-24",
+  "notes": "BYSN Nest 0.6.1\n\nTussenversie met verbeteringen voor vlot werken.\n\nOpgelost:\n- De app haperde op een pc waar de server en het Nest-venster samen draaien: elke klik moest even wachten. De server luistert nu ook op IPv6, zodat «localhost» meteen antwoordt. Werkposten met een server op een andere pc merkten dit niet.\n- Het lint blijft altijd even hoog, ook in een smaller venster en tussen de modules.\n- Het lint flikkert niet meer bij het wisselen van scherm: de schermen worden na het opstarten op de achtergrond geladen.\n- Op het Overzicht staat het lint er weer, met het tabblad Start.\n- Een tabblad dat je zelf koos in het lint springt niet meer terug als het scherm klaar is met laden.\n- Schakelaars, statuslabels en tellers zijn weer rond.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.5.0_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.5.0/bysn-nest-desktop_0.5.0_amd64.deb",
-      "sha256": "f36b6fc87bbb2a72199780079e6a2f96e49f61c8889a955ebef640e4f2036d3d",
-      "size": 2068548
+      "file": "bysn-nest-desktop_0.6.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/bysn-nest-desktop_0.6.1_amd64.deb",
+      "sha256": "70110f26e7836e3e6752b3aaa1732b25a8bdbb24245c79edcc0f34dd78f14300",
+      "size": 2069904
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.5.0_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.5.0/bysn-nest-server_0.5.0_amd64.deb",
-      "sha256": "314b2335a57b59c072024c1076fe08087dc17afc34093bc068970d75300fb8cb",
-      "size": 139208336
+      "file": "bysn-nest-server_0.6.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/bysn-nest-server_0.6.1_amd64.deb",
+      "sha256": "8fdfb2c98e0aff6e37c1a5debe5bdfaf7b45b6457985f2517edf4bdb6eda90d0",
+      "size": 139376300
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.5.0-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.5.0/BYSN-Nest-Werkpost-0.5.0-x64.exe",
-      "sha256": "366ced82eaa525d452507d46d1db5685bc5cfcdf673cf8a68005dd611c2dd103",
-      "size": 3617626
+      "file": "BYSN-Nest-Werkpost-0.6.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/BYSN-Nest-Werkpost-0.6.1-x64.exe",
+      "sha256": "a50896597b9f0c1b0420e4c513e6e3ed40f06ef249a7a052e3ede66ebd2b01f9",
+      "size": 3619189
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.5.0-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.5.0/BYSN-Nest-Server-0.5.0-x64.exe",
-      "sha256": "a1864dffa586676973a333b4174816193cf11c23a9d82bc6c99b3fd97993bac2",
-      "size": 161097182
+      "file": "BYSN-Nest-Server-0.6.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/BYSN-Nest-Server-0.6.1-x64.exe",
+      "sha256": "9541ea26621c45ee32afde09c2054cb3db6ab571b46db249af2421ed192b759c",
+      "size": 164184151
     }
   }
 }
