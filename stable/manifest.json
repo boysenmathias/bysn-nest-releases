@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "date": "2026-12-24",
-  "notes": "BYSN Nest 0.6.1\n\nTussenversie met verbeteringen voor vlot werken.\n\nOpgelost:\n- De app haperde op een pc waar de server en het Nest-venster samen draaien: elke klik moest even wachten. De server luistert nu ook op IPv6, zodat «localhost» meteen antwoordt. Werkposten met een server op een andere pc merkten dit niet.\n- Het lint blijft altijd even hoog, ook in een smaller venster en tussen de modules.\n- Het lint flikkert niet meer bij het wisselen van scherm: de schermen worden na het opstarten op de achtergrond geladen.\n- Op het Overzicht staat het lint er weer, met het tabblad Start.\n- Een tabblad dat je zelf koos in het lint springt niet meer terug als het scherm klaar is met laden.\n- Schakelaars, statuslabels en tellers zijn weer rond.\n\n",
+  "notes": "BYSN Nest 0.6.2\n\nBijwerken werkt altijd.\n\nOpgelost:\n- Bijwerken via Systeem en updates weigerde als het installatiepakket van de huidige versie niet meer te downloaden was; het venster ging dan na even wachten terug naar de oude versie. Nu gaat de update gewoon door. Vooraf komt er altijd een back-up van de gegevens, en lukt de installatie niet, dan start de vorige versie weer.\n- De installer bewaart voortaan een kopie van zichzelf op de server-pc. Bij een volgende update kan Nest daarmee altijd terug naar de geïnstalleerde versie, ook zonder internet naar de oude versie.\n\nHeb je 0.6.0 geïnstalleerd: werk één keer bij met de installer (BYSN-Nest-Server-0.6.2-x64.exe, kies Bijwerken). Daarna werkt bijwerken vanuit Nest weer.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.6.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/bysn-nest-desktop_0.6.1_amd64.deb",
-      "sha256": "70110f26e7836e3e6752b3aaa1732b25a8bdbb24245c79edcc0f34dd78f14300",
-      "size": 2069904
+      "file": "bysn-nest-desktop_0.6.2_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/bysn-nest-desktop_0.6.2_amd64.deb",
+      "sha256": "c4ef53e01db37d4c951dc3d3e2210bb58c3b93f2a3bc2daa8477fe1876393e86",
+      "size": 2071212
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.6.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/bysn-nest-server_0.6.1_amd64.deb",
-      "sha256": "8fdfb2c98e0aff6e37c1a5debe5bdfaf7b45b6457985f2517edf4bdb6eda90d0",
-      "size": 139376300
+      "file": "bysn-nest-server_0.6.2_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/bysn-nest-server_0.6.2_amd64.deb",
+      "sha256": "6b5c4c1c18c31dbb640716527a12a5eac32eda118107f17da20c1213ddb3d027",
+      "size": 139388396
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.6.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/BYSN-Nest-Werkpost-0.6.1-x64.exe",
-      "sha256": "a50896597b9f0c1b0420e4c513e6e3ed40f06ef249a7a052e3ede66ebd2b01f9",
-      "size": 3619189
+      "file": "BYSN-Nest-Werkpost-0.6.2-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/BYSN-Nest-Werkpost-0.6.2-x64.exe",
+      "sha256": "71ee6c6538496532dfb715e70c171341c58a4bd6106bee0db1efd30739b2756c",
+      "size": 3619666
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.6.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.1/BYSN-Nest-Server-0.6.1-x64.exe",
-      "sha256": "9541ea26621c45ee32afde09c2054cb3db6ab571b46db249af2421ed192b759c",
-      "size": 164184151
+      "file": "BYSN-Nest-Server-0.6.2-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/BYSN-Nest-Server-0.6.2-x64.exe",
+      "sha256": "3d117da0daa681e128de05bc0a00f331956646633738ba004043561424a145ff",
+      "size": 164218870
     }
   }
 }
