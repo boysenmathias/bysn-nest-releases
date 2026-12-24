@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "date": "2026-12-24",
-  "notes": "BYSN Nest 0.6.2\n\nBijwerken werkt altijd.\n\nOpgelost:\n- Bijwerken via Systeem en updates weigerde als het installatiepakket van de huidige versie niet meer te downloaden was; het venster ging dan na even wachten terug naar de oude versie. Nu gaat de update gewoon door. Vooraf komt er altijd een back-up van de gegevens, en lukt de installatie niet, dan start de vorige versie weer.\n- De installer bewaart voortaan een kopie van zichzelf op de server-pc. Bij een volgende update kan Nest daarmee altijd terug naar de geïnstalleerde versie, ook zonder internet naar de oude versie.\n\nHeb je 0.6.0 geïnstalleerd: werk één keer bij met de installer (BYSN-Nest-Server-0.6.2-x64.exe, kies Bijwerken). Daarna werkt bijwerken vanuit Nest weer.\n\n",
+  "notes": "BYSN Nest 0.6.3\n\nProjecten en offertes laden sneller.\n\nVerbeterd:\n- De lijsten van projecten en offertes laden veel sneller, vooral met veel projecten of onderdelen. De lijst haalt alleen nog het aantal onderdelen op; de onderdelen zelf komen pas als je een project opent.\n- Onderdelen openen gaat sneller: Nest onthoudt waar de naam op elk onderdeel komt en rekent dat na het opstarten op de achtergrond vooraf uit.\n\nOpgelost:\n- Werd de klok van de server-pc bijgesteld, dan kon Nest een oudere versie van een nesting of postprocessor als de laatste tonen. De tijd in Nest gaat nu nooit meer terug.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.6.2_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/bysn-nest-desktop_0.6.2_amd64.deb",
-      "sha256": "c4ef53e01db37d4c951dc3d3e2210bb58c3b93f2a3bc2daa8477fe1876393e86",
-      "size": 2071212
+      "file": "bysn-nest-desktop_0.6.3_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.3/bysn-nest-desktop_0.6.3_amd64.deb",
+      "sha256": "ea968e8f4af132a06cadce0a4598db85542dd8ce1e6a8af41ea5891f997dd782",
+      "size": 2076884
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.6.2_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/bysn-nest-server_0.6.2_amd64.deb",
-      "sha256": "6b5c4c1c18c31dbb640716527a12a5eac32eda118107f17da20c1213ddb3d027",
-      "size": 139388396
+      "file": "bysn-nest-server_0.6.3_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.3/bysn-nest-server_0.6.3_amd64.deb",
+      "sha256": "b2f95cf705ddcadf5e18d40565538edfc1c752a145489d01ae9b2da67f08740c",
+      "size": 139399504
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.6.2-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/BYSN-Nest-Werkpost-0.6.2-x64.exe",
-      "sha256": "71ee6c6538496532dfb715e70c171341c58a4bd6106bee0db1efd30739b2756c",
-      "size": 3619666
+      "file": "BYSN-Nest-Werkpost-0.6.3-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.3/BYSN-Nest-Werkpost-0.6.3-x64.exe",
+      "sha256": "0abae7cb6e9db555bd47c24e56e9357ebb138e164143ef111ae61ef0f5ce1b8c",
+      "size": 3619152
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.6.2-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.2/BYSN-Nest-Server-0.6.2-x64.exe",
-      "sha256": "3d117da0daa681e128de05bc0a00f331956646633738ba004043561424a145ff",
-      "size": 164218870
+      "file": "BYSN-Nest-Server-0.6.3-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.3/BYSN-Nest-Server-0.6.3-x64.exe",
+      "sha256": "b1fbbba5ec7b4b3d609c05be846e9a13c1e8713f2251dded86bfc69311d29d14",
+      "size": 164317748
     }
   }
 }
