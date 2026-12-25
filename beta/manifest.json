@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.6.4",
-  "date": "2026-12-24",
-  "notes": "BYSN Nest 0.6.4\n\nPrijsberekening overzichtelijker, en Nest bewaakt de NC van je machine.\n\nNieuw:\n- Prijsberekening in tabbladen (Overzicht, Kostprijs, Verkoopprijs, Offerte) met één knop Opslaan.\n- Per stuk: staffelkorting (tot 8 trappen), minimumprijs per stuk en afronden naar boven; margebewaking en een rekenvoorbeeld van 1 tot 500 stuks.\n- Offerte: levertermijn op de PDF en een standaard begeleidende tekst; geldigheid en btw staan nu bij de offerte-instellingen.\n- Calculatielijst met kerncijfers als filter (nog te versturen, wacht op antwoord, verloopt, aanvaard), marge en resterende dagen; een calculatie toont kost, verkoop en marge met een stappenbalk.\n- Goed gesneden programma's bewaren per machine (CAM, bij een goedgekeurde nesting: «Goed gesneden: bewaren»). Na elke update maakt Nest het programma opnieuw; geeft dat andere NC, dan zie je een melding op de machinepagina en bij elke nieuwe CAM.\n- Deratech KEBA-postprocessor 1.8: dezelfde NC als 1.7, met meer proeven (29).\n\nOpgelost:\n- Gaf een nieuwe CAM geen NC meer, dan bleef het vorige bestand in de NC-map voor de machine klaarstaan. Nest haalt het nu weg.\n- Het lint blijft overal even hoog: lange knopteksten en drie kleine knoppen onder elkaar duwden de groepsnaam niet meer onder de rand.\n\n",
+  "version": "0.6.5",
+  "date": "2026-12-25",
+  "notes": "BYSN Nest 0.6.5\n\nOpgelost:\n- Met een Nest2D-licentie zonder extra machines (bv. DEV) weigerde Nest elke NC met «de Nest2D-licentie bevat geen machines». De standaardmachine is nu altijd inbegrepen.\n- Nesten vanaf een hoek: de stukken die het verst reiken (bv. lange stroken) komen nu in de starthoek en blijven niet halverwege de plaat liggen.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.6.4_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.4/bysn-nest-desktop_0.6.4_amd64.deb",
-      "sha256": "cc7e5a62a18d8a0561cf7f56e23654b5bca6e673c5dce5cf0fed9bc29372edd7",
-      "size": 2075480
+      "file": "bysn-nest-desktop_0.6.5_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.5/bysn-nest-desktop_0.6.5_amd64.deb",
+      "sha256": "9b31c58ee7838df2c2a2eb32955b3104314db2d9d3ec00e3158332594a367273",
+      "size": 2070368
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.6.4_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.4/bysn-nest-server_0.6.4_amd64.deb",
-      "sha256": "04d23488d21ceb6b2c3700d3ad511667ba08050d3c7eaf785b69f3feb253b374",
-      "size": 139516484
+      "file": "bysn-nest-server_0.6.5_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.5/bysn-nest-server_0.6.5_amd64.deb",
+      "sha256": "645b52ae5b30a006a6e1a319489ec514cf4888c65eb283c65da366e432fbbd15",
+      "size": 139592428
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.6.4-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.4/BYSN-Nest-Werkpost-0.6.4-x64.exe",
-      "sha256": "de4db304843506342ba6ced5febeb1ba0060bbb9a531633b117eaa84937fb5cb",
-      "size": 3619715
+      "file": "BYSN-Nest-Werkpost-0.6.5-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.5/BYSN-Nest-Werkpost-0.6.5-x64.exe",
+      "sha256": "e17025e4f23efd81ec3a731455ba327947076a2b7735ba87299eba56a8338329",
+      "size": 3619271
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.6.4-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.4/BYSN-Nest-Server-0.6.4-x64.exe",
-      "sha256": "22bc7bf4d7e4fc15395a24681d85335dfa283108ed0c346971b3db998fd6f787",
-      "size": 164359397
+      "file": "BYSN-Nest-Server-0.6.5-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.6.5/BYSN-Nest-Server-0.6.5-x64.exe",
+      "sha256": "6e2f91c26a5a271a8375bc99bf3e29035270b245010c545f62a7fdf3e8cd6b61",
+      "size": 164317577
     }
   }
 }
