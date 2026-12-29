@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "date": "2026-12-29",
-  "notes": "BYSN Nest 0.7.2\n\nOpgelost:\n- Bij manueel nesten kon een draaiing met Ctrl+scrollwiel de nesting blokkeren: daarna gaf elke bewerking «Ongeldige verplaatsing.». Het wiel draait nu per toegestane hoek, en een wijziging die de server weigert, blijft niet meer hangen.\n- Een geplakt stuk kwam bijna bovenop het origineel te liggen en was niet te zien. Het komt nu op een vrije plek van de plaat die je bekijkt, of midden op de plaat als er geen plaats meer is.\n\nVerbeterd:\n- Automatisch nesten: na het verdichten gaan stukken van de laatste plaat naar de vrijgekomen ruimte op de eerdere platen. Raakt de laatste plaat leeg, dan valt ze weg.\n- Draaien of spiegelen tegen een ander stuk: geen melding meer; het stuk kleurt even rood en draait toch als je een paar keer na elkaar verder draait.\n- Import: meerdere rijen selecteren met Ctrl+klik en Shift+klik, en voor de hele selectie in één keer het project kiezen. Het project bovenaan overschrijft rijen met een eigen project niet meer.\n- Gaten vullen toont ook de stukken van de nesting die nog niet geplaatst zijn.\n\n",
+  "notes": "BYSN Nest 0.7.3\n\nOpgelost:\n- Automatisch nesten: stukken kwamen soms te dicht bij elkaar of bij de plaatrand te liggen. De tussenafstand en de rand worden nu altijd aangehouden.\n- Een grote nesting kon de pc vastzetten doordat de rekenmotor te veel geheugen gebruikte. Elk rekenproces heeft nu een geheugengrens; Nest gaat dan verder met het beste resultaat tot dan.\n- Een manuele microjoint voor alle stuks lag op elk stuk anders ten opzichte van de insteek. Ze legt nu de insteek op haar plek, zodat alle stuks er hetzelfde uitzien.\n- Na het intrekken van een plaatgoedkeuring stonden manuele CAM-aanpassingen dubbel.\n- Knippen met Ctrl+X werkt bij manueel nesten.\n- Plaat toevoegen: een getalveld zoals de breedte kan weer leeggemaakt worden.\n\nVerbeterd:\n- Automatisch nesten gebruikt de hele rekentijd om te verbeteren: verdichten, stukken naar eerdere platen schuiven en de laatste platen samen opnieuw nesten. De tussenresultaten komen in volgorde binnen.\n- Gaten vullen legt de stukken zoals het nesten: gedraaid waar ze beter passen, met de juiste tussenafstand.\n- NC-bestandsnaam: met een naampatroon op de machine blijven {nesting} en {plaat} gelijk als je de nesting herziet of per plaat goedkeurt. Een nieuwe NC van dezelfde plaat krijgt zo dezelfde naam en overschrijft de vorige op de machine.\n- CAM: de inloop waarmee de machine na een microjoint of brug opnieuw insteekt, is nu ook in de CAM te zien.\n- CAM: een microjoint of brug zetten schrijft alleen de gewijzigde plaat opnieuw. Bij grote nestings gaat dat veel sneller.\n- Manueel nesten: na doorduwen gaat een stuk over de plaatrand, en je kunt tot 1,5 m rond de plaat uitzoomen en verschuiven.\n- Kiosk: gesneden platen blijven zichtbaar met een vinkje zolang de nesting nog platen te snijden heeft.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.7.2_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/bysn-nest-desktop_0.7.2_amd64.deb",
-      "sha256": "7364b76034c7553f3af8dbefb1c14509cac862a2fe7d86e98c929b7e7a2cc3e4",
-      "size": 2083488
+      "file": "bysn-nest-desktop_0.7.3_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.3/bysn-nest-desktop_0.7.3_amd64.deb",
+      "sha256": "4595726de87a9e5c3de5d8a39c12b0e5255bc98c00a4a0ac4e1051839d41b5b5",
+      "size": 2096276
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.7.2_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/bysn-nest-server_0.7.2_amd64.deb",
-      "sha256": "aa32393e97ad8afe480b4b0ac4c62bf49fb37184a46709c3d726bb4b53f3b0dc",
-      "size": 139678276
+      "file": "bysn-nest-server_0.7.3_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.3/bysn-nest-server_0.7.3_amd64.deb",
+      "sha256": "27b203dafcba98e2338976f68114d53d753dfe686a3023fc8693b134759ae65b",
+      "size": 139684472
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.7.2-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/BYSN-Nest-Werkpost-0.7.2-x64.exe",
-      "sha256": "4562290c421194debe9bee4001f22645bd680803f4e9315581d3e7513df8fcde",
-      "size": 3639319
+      "file": "BYSN-Nest-Werkpost-0.7.3-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.3/BYSN-Nest-Werkpost-0.7.3-x64.exe",
+      "sha256": "ab16b9dc4f3b382e9d447fffd21dcd2bcf4d4ac919018c815a16a329dc67466a",
+      "size": 3639148
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.7.2-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/BYSN-Nest-Server-0.7.2-x64.exe",
-      "sha256": "bac7287de7b042cb4042dd8f42ea0fc79186976957992d380a6228cae16216d7",
-      "size": 164468113
+      "file": "BYSN-Nest-Server-0.7.3-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.3/BYSN-Nest-Server-0.7.3-x64.exe",
+      "sha256": "72f20a4986d8f3f6990071c5fced55caab905f4337e4a1441d0609425edd9e56",
+      "size": 164608820
     }
   }
 }
