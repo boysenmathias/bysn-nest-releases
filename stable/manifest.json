@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.7.0",
-  "date": "2026-12-28",
-  "notes": "fix(installer): lokale variabele L botste met vertaalfunctie L() in Inno Setup\n\nPascal kent geen hoofdlettergevoeligheid: de nieuwe globale functie L(NL, EN)\nen de lokale variabele L in NestPort en de functie eronder gaven\n'Duplicate identifier' en braken de Windows-release van 0.7.0 af.\n\n",
+  "version": "0.7.1",
+  "date": "2026-12-29",
+  "notes": "BYSN Nest 0.7.1\n\nOpgelost:\n- Goedkeuren per plaat kon na het intrekken van een goedkeuring en opnieuw nesten weigeren met «Onderdeel hoort niet bij deze nesting.». Een nesting waarin dit al gebeurde, herstelt zich bij de volgende wijziging.\n- Het lint springt niet meer even terug naar Start als je naar een ander deel van een nesting gaat.\n\nVerbeterd:\n- 3D-import: onderdelen met veel detail (bv. gegraveerde tekst) maken de import niet meer traag; een vlakke plaat die niet als plaatwerk herkend wordt, krijgt toch een uitslag; meer normdelen herkend (klembout, ankerbout, lasmoer).\n- 3D-import: een stuk aanklikken toont het groot, met waarom het (niet) meekomt; het model opent groot in een apart venster.\n- De taal kies je nu ook bij Systeem en updates.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.7.0_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.0/bysn-nest-desktop_0.7.0_amd64.deb",
-      "sha256": "d9acc3ab4aa7ca96bac54afaf6d0aaae4d07601cac03243af6273cb14d8c4c20",
-      "size": 2087088
+      "file": "bysn-nest-desktop_0.7.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/bysn-nest-desktop_0.7.1_amd64.deb",
+      "sha256": "bbf6ae2c696c40ef3aa5c673cee0639b4e2f272b508c5b64ddf384718dbb8f17",
+      "size": 2089580
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.7.0_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.0/bysn-nest-server_0.7.0_amd64.deb",
-      "sha256": "f6809d354d937d22f734fcf9a985b0af3b1f9d23d6570925295408c56dd9e109",
-      "size": 139516132
+      "file": "bysn-nest-server_0.7.1_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/bysn-nest-server_0.7.1_amd64.deb",
+      "sha256": "8b7881bac96bb9a8549682552cb21f63cb3f30f7eaa30aac412b8bc19e591e13",
+      "size": 139607696
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.7.0-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.0/BYSN-Nest-Werkpost-0.7.0-x64.exe",
-      "sha256": "a93c01192ef98359829be4ab7dee5c09647736e9c5e78e9071d8aaf83f9d0995",
-      "size": 3637686
+      "file": "BYSN-Nest-Werkpost-0.7.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/BYSN-Nest-Werkpost-0.7.1-x64.exe",
+      "sha256": "f5c8e9d15554a83042a797c510dd5205603bce89b6f1abe7b94733015a37f773",
+      "size": 3639352
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.7.0-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.0/BYSN-Nest-Server-0.7.0-x64.exe",
-      "sha256": "608609afd343cc00391d23a41181c7fc01a29adf95fcaf138b5de8d547592ac0",
-      "size": 164440955
+      "file": "BYSN-Nest-Server-0.7.1-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/BYSN-Nest-Server-0.7.1-x64.exe",
+      "sha256": "719845963da57a6800a2e339a68cdbbd603a08db3da0f205b27c6889e8893c18",
+      "size": 164465741
     }
   }
 }
