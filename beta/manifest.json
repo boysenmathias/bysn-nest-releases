@@ -1,34 +1,34 @@
 {
   "product": "bysn-nest",
   "channel": "stable",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "date": "2026-12-29",
-  "notes": "BYSN Nest 0.7.1\n\nOpgelost:\n- Goedkeuren per plaat kon na het intrekken van een goedkeuring en opnieuw nesten weigeren met «Onderdeel hoort niet bij deze nesting.». Een nesting waarin dit al gebeurde, herstelt zich bij de volgende wijziging.\n- Het lint springt niet meer even terug naar Start als je naar een ander deel van een nesting gaat.\n\nVerbeterd:\n- 3D-import: onderdelen met veel detail (bv. gegraveerde tekst) maken de import niet meer traag; een vlakke plaat die niet als plaatwerk herkend wordt, krijgt toch een uitslag; meer normdelen herkend (klembout, ankerbout, lasmoer).\n- 3D-import: een stuk aanklikken toont het groot, met waarom het (niet) meekomt; het model opent groot in een apart venster.\n- De taal kies je nu ook bij Systeem en updates.\n\n",
+  "notes": "BYSN Nest 0.7.2\n\nOpgelost:\n- Bij manueel nesten kon een draaiing met Ctrl+scrollwiel de nesting blokkeren: daarna gaf elke bewerking «Ongeldige verplaatsing.». Het wiel draait nu per toegestane hoek, en een wijziging die de server weigert, blijft niet meer hangen.\n- Een geplakt stuk kwam bijna bovenop het origineel te liggen en was niet te zien. Het komt nu op een vrije plek van de plaat die je bekijkt, of midden op de plaat als er geen plaats meer is.\n\nVerbeterd:\n- Automatisch nesten: na het verdichten gaan stukken van de laatste plaat naar de vrijgekomen ruimte op de eerdere platen. Raakt de laatste plaat leeg, dan valt ze weg.\n- Draaien of spiegelen tegen een ander stuk: geen melding meer; het stuk kleurt even rood en draait toch als je een paar keer na elkaar verder draait.\n- Import: meerdere rijen selecteren met Ctrl+klik en Shift+klik, en voor de hele selectie in één keer het project kiezen. Het project bovenaan overschrijft rijen met een eigen project niet meer.\n- Gaten vullen toont ook de stukken van de nesting die nog niet geplaatst zijn.\n\n",
   "release_manifest_url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v{version}/manifest.json",
   "artifacts": {
     "deb-desktop-x86_64": {
-      "file": "bysn-nest-desktop_0.7.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/bysn-nest-desktop_0.7.1_amd64.deb",
-      "sha256": "bbf6ae2c696c40ef3aa5c673cee0639b4e2f272b508c5b64ddf384718dbb8f17",
-      "size": 2089580
+      "file": "bysn-nest-desktop_0.7.2_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/bysn-nest-desktop_0.7.2_amd64.deb",
+      "sha256": "7364b76034c7553f3af8dbefb1c14509cac862a2fe7d86e98c929b7e7a2cc3e4",
+      "size": 2083488
     },
     "deb-x86_64": {
-      "file": "bysn-nest-server_0.7.1_amd64.deb",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/bysn-nest-server_0.7.1_amd64.deb",
-      "sha256": "8b7881bac96bb9a8549682552cb21f63cb3f30f7eaa30aac412b8bc19e591e13",
-      "size": 139607696
+      "file": "bysn-nest-server_0.7.2_amd64.deb",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/bysn-nest-server_0.7.2_amd64.deb",
+      "sha256": "aa32393e97ad8afe480b4b0ac4c62bf49fb37184a46709c3d726bb4b53f3b0dc",
+      "size": 139678276
     },
     "win-desktop-x86_64": {
-      "file": "BYSN-Nest-Werkpost-0.7.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/BYSN-Nest-Werkpost-0.7.1-x64.exe",
-      "sha256": "f5c8e9d15554a83042a797c510dd5205603bce89b6f1abe7b94733015a37f773",
-      "size": 3639352
+      "file": "BYSN-Nest-Werkpost-0.7.2-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/BYSN-Nest-Werkpost-0.7.2-x64.exe",
+      "sha256": "4562290c421194debe9bee4001f22645bd680803f4e9315581d3e7513df8fcde",
+      "size": 3639319
     },
     "win-x86_64": {
-      "file": "BYSN-Nest-Server-0.7.1-x64.exe",
-      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.1/BYSN-Nest-Server-0.7.1-x64.exe",
-      "sha256": "719845963da57a6800a2e339a68cdbbd603a08db3da0f205b27c6889e8893c18",
-      "size": 164465741
+      "file": "BYSN-Nest-Server-0.7.2-x64.exe",
+      "url": "https://github.com/boysenmathias/bysn-nest-releases/releases/download/v0.7.2/BYSN-Nest-Server-0.7.2-x64.exe",
+      "sha256": "bac7287de7b042cb4042dd8f42ea0fc79186976957992d380a6228cae16216d7",
+      "size": 164468113
     }
   }
 }
